@@ -1,5 +1,11 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Biezz — AI Systems, Automation, Interactive Worlds" width="100%" />
+  <a href="https://git-wrapped.com/profiles/biezz-2?theme=2">
+    <img
+      src="https://git-wrapped.com/api/github/wrapped-card?username=biezz-2&theme=2"
+      alt="My 2026 GitHub Wrapped"
+      width="100%"
+    />
+  </a>
 </p>
 
 <h1 align="center">Hey, I'm Biezz 👋</h1>
@@ -9,81 +15,100 @@
 </p>
 
 <p align="center">
-  I build software, connect tools, and explore practical ways to bring AI agents and creative systems together.
+  Building software, connecting tools, and exploring practical ways to bring AI agents and creative technology together.
   <br />
-  Based in Indonesia 🇮🇩
+  Indonesia 🇮🇩
 </p>
 
 <p align="center">
-  <a href="https://www.biezz.my.id/"><img src="https://img.shields.io/badge/Website-biezz.my.id-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://github.com/biezz-2"><img src="https://img.shields.io/badge/GitHub-biezz--2-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/osissmaitfi"><img src="https://img.shields.io/badge/Team-OSIS%20SMAIT%20FI-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="OSIS SMAIT FI" /></a>
+  <a href="https://www.biezz.my.id/"><img src="https://img.shields.io/badge/Website-biezz.my.id-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://github.com/biezz-2"><img src="https://img.shields.io/badge/GitHub-biezz--2-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/osissmaitfi"><img src="https://img.shields.io/badge/Team-OSIS%20SMAIT%20FI-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="OSIS SMAIT FI" /></a>
 </p>
 
 ---
 
-## About
+## Live GitHub Dashboard
 
-I'm interested in building useful systems at the intersection of software engineering, AI, and creative technology.
-
-- 🤖 **Agentic systems** — orchestration, connected tools, and multi-agent workflows.
-- 🔌 **Automation & MCP** — making tools and services work together.
-- 🧠 **Knowledge systems** — graph-based memory, retrieval, and connected information.
-- 🌌 **Interactive worlds** — 3D environments, game-related tooling, and immersive experiences.
-- 🛠️ **Developer tooling** — practical workflows that make complex projects easier to build and maintain.
-
-## Selected Projects
+These cards are generated from GitHub data rather than manually typed counters.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/biezz-2/langgraph-enterprise-platform">LangGraph Enterprise Platform</a></h3>
-      <p>Enterprise LangGraph platform combining FalkorDB and Graphiti memory, a 3D knowledge graph, and a unified Next.js dashboard.</p>
-      <p><sub>LangGraph · Graphiti · FalkorDB · Next.js</sub></p>
+      <a href="https://github.com/stats-organization/github-stats-extended">
+        <img
+          src="https://github-stats-extended.vercel.app/api?username=biezz-2&show_icons=true&rank_icon=github&hide_border=true&theme=transparent"
+          alt="Live GitHub statistics for Biezz"
+          width="100%"
+        />
+      </a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/biezz-2/crawler-skill-library">Crawler Skill Library</a></h3>
-      <p>A structured library of video, motion, web, and history references, with per-entry skills and an ingest/validation pipeline.</p>
-      <p><sub>Knowledge library · Crawling · Skills · Validation</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/biezz-2/All-agent-route">All Agent Route</a></h3>
-      <p>An MCP-oriented project for routing and working across connected tools and servers.</p>
-      <p><sub>MCP · Tool integration · Automation</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/biezz-2/wahadesk">WAHAdesk</a></h3>
-      <p>A native Windows desktop WhatsApp client built with Rust and egui, with an embedded engine and optional local/remote connectivity.</p>
-      <p><sub>Rust · egui · Desktop applications</sub></p>
+      <a href="https://github.com/stats-organization/github-stats-extended">
+        <img
+          src="https://github-stats-extended.vercel.app/api/top-langs/?username=biezz-2&layout=compact&langs_count=8&hide_border=true&theme=transparent"
+          alt="Live top programming languages for Biezz"
+          width="100%"
+        />
+      </a>
     </td>
   </tr>
 </table>
 
+### Recent Activity · Last 31 Days
+
 <p align="center">
-  <a href="https://github.com/biezz-2?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20all%20repositories-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
+    <img
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=biezz-2&theme=github-compact&hide_border=true&days=31&area=true"
+      alt="GitHub activity graph for the last 31 days"
+      width="100%"
+    />
   </a>
 </p>
 
-## Current Focus
+---
 
-- Designing reliable agent workflows and tool integrations.
-- Exploring graph-backed memory and knowledge interfaces.
-- Building practical automation and developer tools.
-- Experimenting with interactive 3D and game-related experiences.
+## Featured Projects
 
-## GitHub Overview
+Repository cards below pull their names, descriptions, and repository metrics dynamically from GitHub.
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=biezz-2&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Biezz's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biezz-2&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/biezz-2/langgraph-enterprise-platform">
+        <img src="https://github-stats-extended.vercel.app/api/pin/?username=biezz-2&repo=langgraph-enterprise-platform&show_owner=true&hide_border=true&theme=transparent" alt="LangGraph Enterprise Platform repository card" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/biezz-2/crawler-skill-library">
+        <img src="https://github-stats-extended.vercel.app/api/pin/?username=biezz-2&repo=crawler-skill-library&show_owner=true&hide_border=true&theme=transparent" alt="Crawler Skill Library repository card" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/biezz-2/All-agent-route">
+        <img src="https://github-stats-extended.vercel.app/api/pin/?username=biezz-2&repo=All-agent-route&show_owner=true&hide_border=true&theme=transparent" alt="All Agent Route repository card" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/biezz-2/wahadesk">
+        <img src="https://github-stats-extended.vercel.app/api/pin/?username=biezz-2&repo=wahadesk&show_owner=true&hide_border=true&theme=transparent" alt="WAHAdesk repository card" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=biezz-2&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-</p>
+---
+
+## What I Explore
+
+- 🤖 **Agentic systems** — orchestration, connected tools, and multi-agent workflows.
+- 🔌 **Automation & MCP** — connecting tools, services, and workflows.
+- 🧠 **Knowledge systems** — graph-based memory and connected information.
+- 🌌 **Interactive worlds** — 3D environments, game-related tooling, and immersive experiences.
+- 🛠️ **Developer tooling** — practical workflows for building and maintaining software.
 
 ## Let's Connect
 
@@ -98,3 +123,11 @@ I'm interested in building useful systems at the intersection of software engine
 <p align="center">
   <sub>Building, learning, and shipping — one project at a time.</sub>
 </p>
+
+<!--
+LIVE DATA NOTES
+- Git Wrapped: year-to-date public contribution summary and share card.
+- GitHub Stats Extended: account stats, languages, and live repository cards.
+- Activity Graph: recent contribution activity over the last 31 days.
+These are external dynamic services; upstream caching and API limits can delay refreshes.
+-->
