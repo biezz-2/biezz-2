@@ -1,6 +1,8 @@
-<!-- Profile README for @biezz-2 -->
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Biezz — AI Systems, Automation, Interactive Worlds" width="100%" />
+</p>
 
-<h1 align="center">Biezz</h1>
+<h1 align="center">Hey, I'm Biezz 👋</h1>
 
 <p align="center">
   <strong>AI Builder · Software Engineer · Systems Explorer</strong>
